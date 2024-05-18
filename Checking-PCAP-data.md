@@ -11,7 +11,7 @@ To review a report you can export it as JSON or CSV to Excel or any other tool y
 
 #### Reviewing PCAP data
 So far there are 2 variants Braktooth or Internalblue wireshark installations.
-for braktooth exploits, you can use the following Wireshark binary that can be found at `/usr/share/Btoolkit/modules/tools/braktooth/wdissector/bin/wireshark`
+for braktooth exploits, you can use the following Wireshark binary that can be found at `/usr/share/BlueToolkit/modules/tools/braktooth/wdissector/bin/wireshark`
 If you use a VM, you can install Braktooth on your machine, without writing to the development board, that way you would be able to access a Wireshark binary.
 For Internalblue you can use the following script
 ```
